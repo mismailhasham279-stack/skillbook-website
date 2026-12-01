@@ -112,7 +112,7 @@ const HERO_SLIDES = [
     title: 'Lightweight Chromebooks &',
     highlight: 'Fast ChromeOS Devices.',
     subtitle: 'Verified HP, Acer, and Lenovo Chromebooks with Play Store support, long battery backup, and instant boot speeds.',
-    image: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=85',
+    image: '/chromebook-hero.webp',
     fallbackImage: FALLBACK_LAPTOP,
     buttonText: 'Explore Chromebooks',
     targetCategory: 'Chromebooks'
