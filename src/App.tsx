@@ -2358,6 +2358,9 @@ export default function App() {
             <button type="button" onClick={() => setIsTermsOpen(true)} className="hover:text-white underline">
               Terms & Conditions
             </button>
+            <a href="/blog/" className="hover:text-white underline">
+              Blog
+            </a>
             <span>COD Confirmed Orders Only</span>
           </div>
         </div>
